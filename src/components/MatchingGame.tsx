@@ -294,21 +294,15 @@ export function MatchingGame() {
   // Render a magnified card
   const renderMagnifiedCard = (card: CardData) => {
     return (
-      <div className="flex justify-center items-center p-4">
+      <div className="flex justify-center items-center p-4 w-full">
         <div
-          className="relative bg-white rounded-lg shadow-2xl"
-          style={{
-            transform: "scale(1.5)",
-            width: "auto",
-            height: "auto",
-            margin: "0 auto",
-          }}
+          className="overflow-hidden relative w-full bg-white rounded-lg shadow-2xl"
+          style={{ maxWidth: "min(90vw, 64rem)", maxHeight: "70vh" }}
         >
           <img
             src={card.src}
             alt={`Card ${card.id}`}
-            className="object-contain rounded-lg max-h-[40vh]"
-            style={{ maxWidth: "100%" }}
+            className="object-contain w-full h-full"
           />
         </div>
       </div>
@@ -443,26 +437,28 @@ export function MatchingGame() {
   };
 
   return (
-    <div className="flex flex-col w-full">
+    <div className="flex overflow-x-hidden flex-col flex-1 w-full">
       {renderSelectors()}
 
-      <h2 className="mb-2 text-xl font-bold text-center text-blue-700">
-        {currentConference?.name}
-      </h2>
-      <p className="mb-4 text-center text-gray-600">
-        Playing session:{" "}
-        <span className="font-semibold text-blue-700">
-          {currentSession?.name ?? "Select a session"}
-        </span>
-      </p>
+      <div className="flex flex-col w-full">
+        <h2 className="mb-2 text-xl font-bold text-center text-blue-700">
+          {currentConference?.name}
+        </h2>
+        <p className="mb-4 text-center text-gray-600">
+          Playing session:{" "}
+          <span className="font-semibold text-blue-700">
+            {currentSession?.name ?? "Select a session"}
+          </span>
+        </p>
+      </div>
 
-      <div className="flex flex-row w-full h-[75vh] m-0">
+      <div className="flex flex-row flex-1 m-0 w-full">
         <div className="flex flex-col w-1/2 bg-blue-50 border-r border-gray-300">
           <div className="py-4 mb-0 text-2xl font-bold text-center text-white bg-blue-600 shadow-md">
             Speakers
           </div>
           <div
-            className="grid gap-6 w-full p-8 bg-blue-50 h-[calc(75vh-4rem)] relative overflow-auto content-start"
+            className="grid overflow-auto relative flex-1 gap-6 content-start p-8 w-full bg-blue-50"
             style={{
               gridTemplateColumns: "repeat(auto-fill, minmax(140px, 1fr))",
             }}
@@ -482,7 +478,7 @@ export function MatchingGame() {
                 className="flex absolute inset-0 z-10 justify-center items-center bg-black bg-opacity-70"
                 onClick={handleTextOverlayClick}
               >
-                <div className="w-[80%] max-w-xl">
+                <div className="w-[90%] max-w-xl">
                   {renderMagnifiedCard(selectedTextCard)}
                 </div>
               </div>
@@ -495,7 +491,7 @@ export function MatchingGame() {
             Images
           </div>
           <div
-            className="grid gap-6 w-full p-8 bg-blue-50 h-[calc(75vh-4rem)] relative overflow-auto content-start"
+            className="grid overflow-auto relative flex-1 gap-6 content-start p-8 w-full bg-blue-50"
             style={{
               gridTemplateColumns: "repeat(auto-fill, minmax(140px, 1fr))",
             }}
@@ -515,7 +511,7 @@ export function MatchingGame() {
                 className="flex absolute inset-0 z-10 justify-center items-center bg-black bg-opacity-70"
                 onClick={handleImageOverlayClick}
               >
-                <div className="w-[80%] max-w-xl">
+                <div className="w-[90%] max-w-xl">
                   {renderMagnifiedCard(selectedImageCard)}
                 </div>
               </div>
@@ -524,22 +520,14 @@ export function MatchingGame() {
         </div>
       </div>
 
-      {/* Game info */}
-      <div className="mb-4 text-center">
-        <p className="text-lg">
-          Matched Pairs: <span className="font-bold">{matchedPairs}</span> /{" "}
-          <span className="font-bold">{textCards.length}</span>
-        </p>
-      </div>
-
       {isAwaitingAdvance && (
         <div
-          className="flex fixed inset-0 z-40 justify-end items-start bg-black bg-opacity-0 cursor-pointer"
+          className="flex fixed inset-0 z-40 justify-end items-end bg-black bg-opacity-0 cursor-pointer"
           onClick={handleAdvanceClick}
         >
           <div
-            className={`px-6 py-4 w-full text-center bg-red-50 shadow-xl transition-transform ${
-              pendingMatchIsCorrect ? "bg-green-50" : "bg-red-50"
+            className={`bottom-0 px-6 py-4 w-full text-center shadow-xl transition-transform ${
+              pendingMatchIsCorrect ? "bg-green-100" : "bg-red-100"
             }`}
           >
             <h3 className="mb-1 text-2xl font-bold text-blue-700">
