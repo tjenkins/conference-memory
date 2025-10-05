@@ -1,0 +1,304 @@
+{
+  "conferences": [
+    {
+      "id": "2025-october",
+      "name": "October 2025",
+      "sessions": [
+        {
+          "id": "saturday-morning",
+          "name": "Saturday Morning",
+          "pairs": [
+            {
+              "id": 1,
+              "text": "/images/2025-october/saturday-morning/1-text.png",
+              "image": "/images/2025-october/saturday-morning/1-image.png"
+            },
+            {
+              "id": 2,
+              "text": "/images/2025-october/saturday-morning/2-text.png",
+              "image": "/images/2025-october/saturday-morning/2-image.png"
+            },
+            {
+              "id": 3,
+              "text": "/images/2025-october/saturday-morning/3-text.png",
+              "image": "/images/2025-october/saturday-morning/3-image.png"
+            },
+            {
+              "id": 4,
+              "text": "/images/2025-october/saturday-morning/4-text.png",
+              "image": "/images/2025-october/saturday-morning/4-image.png"
+            },
+            {
+              "id": 5,
+              "text": "/images/2025-october/saturday-morning/5-text.png",
+              "image": "/images/2025-october/saturday-morning/5-image.png"
+            },
+            {
+              "id": 6,
+              "text": "/images/2025-october/saturday-morning/6-text.png",
+              "image": "/images/2025-october/saturday-morning/6-image.png"
+            }
+          ]
+        },
+        {
+          "id": "saturday-afternoon",
+          "name": "Saturday Afternoon",
+          "pairs": [
+            {
+              "id": 1,
+              "text": "/images/2025-october/saturday-afternoon/1-text.png",
+              "image": "/images/2025-october/saturday-afternoon/1-image.png"
+            },
+            {
+              "id": 2,
+              "text": "/images/2025-october/saturday-afternoon/2-text.png",
+              "image": "/images/2025-october/saturday-afternoon/2-image.png"
+            },
+            {
+              "id": 3,
+              "text": "/images/2025-october/saturday-afternoon/3-text.png",
+              "image": "/images/2025-october/saturday-afternoon/3-image.png"
+            },
+            {
+              "id": 4,
+              "text": "/images/2025-october/saturday-afternoon/4-text.png",
+              "image": "/images/2025-october/saturday-afternoon/4-image.png"
+            },
+            {
+              "id": 5,
+              "text": "/images/2025-october/saturday-afternoon/5-text.png",
+              "image": "/images/2025-october/saturday-afternoon/5-image.png"
+            },
+            {
+              "id": 6,
+              "text": "/images/2025-october/saturday-afternoon/6-text.png",
+              "image": "/images/2025-october/saturday-afternoon/6-image.png"
+            }
+          ]
+        },
+        {
+          "id": "saturday-evening",
+          "name": "Saturday Evening",
+          "pairs": [
+            {
+              "id": 1,
+              "text": "/images/2025-october/saturday-evening/1-text.png",
+              "image": "/images/2025-october/saturday-evening/1-image.png"
+            },
+            {
+              "id": 2,
+              "text": "/images/2025-october/saturday-evening/2-text.png",
+              "image": "/images/2025-october/saturday-evening/2-image.png"
+            },
+            {
+              "id": 3,
+              "text": "/images/2025-october/saturday-evening/3-text.png",
+              "image": "/images/2025-october/saturday-evening/3-image.png"
+            },
+            {
+              "id": 4,
+              "text": "/images/2025-october/saturday-evening/4-text.png",
+              "image": "/images/2025-october/saturday-evening/4-image.png"
+            },
+            {
+              "id": 5,
+              "text": "/images/2025-october/saturday-evening/5-text.png",
+              "image": "/images/2025-october/saturday-evening/5-image.png"
+            }
+          ]
+        },
+        {
+          "id": "sunday-morning",
+          "name": "Sunday Morning",
+          "pairs": [
+            {
+              "id": 1,
+              "text": "/images/2025-october/sunday-morning/1-text.png",
+              "image": "/images/2025-october/sunday-morning/1-image.png"
+            },
+            {
+              "id": 2,
+              "text": "/images/2025-october/sunday-morning/2-text.png",
+              "image": "/images/2025-october/sunday-morning/2-image.png"
+            },
+            {
+              "id": 3,
+              "text": "/images/2025-october/sunday-morning/3-text.png",
+              "image": "/images/2025-october/sunday-morning/3-image.png"
+            },
+            {
+              "id": 4,
+              "text": "/images/2025-october/sunday-morning/4-text.png",
+              "image": "/images/2025-october/sunday-morning/4-image.png"
+            },
+            {
+              "id": 5,
+              "text": "/images/2025-october/sunday-morning/5-text.png",
+              "image": "/images/2025-october/sunday-morning/5-image.png"
+            },
+            {
+              "id": 6,
+              "text": "/images/2025-october/sunday-morning/6-text.png",
+              "image": "/images/2025-october/sunday-morning/6-image.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2025-april",
+      "name": "April 2025",
+      "sessions": [
+        {
+          "id": "saturday-morning",
+          "name": "Saturday Morning",
+          "pairs": [
+            {
+              "id": 1,
+              "text": "/images/2025-april/saturday-morning/1-text.png",
+              "image": "/images/2025-april/saturday-morning/1-image.png"
+            },
+            {
+              "id": 2,
+              "text": "/images/2025-april/saturday-morning/2-text.png",
+              "image": "/images/2025-april/saturday-morning/2-image.png"
+            },
+            {
+              "id": 3,
+              "text": "/images/2025-april/saturday-morning/3-text.png",
+              "image": "/images/2025-april/saturday-morning/3-image.png"
+            },
+            {
+              "id": 4,
+              "text": "/images/2025-april/saturday-morning/4-text.png",
+              "image": "/images/2025-april/saturday-morning/4-image.png"
+            },
+            {
+              "id": 5,
+              "text": "/images/2025-april/saturday-morning/5-text.png",
+              "image": "/images/2025-april/saturday-morning/5-image.png"
+            },
+            {
+              "id": 6,
+              "text": "/images/2025-april/saturday-morning/6-text.png",
+              "image": "/images/2025-april/saturday-morning/6-image.png"
+            }
+          ]
+        },
+        {
+          "id": "saturday-afternoon",
+          "name": "Saturday Afternoon",
+          "pairs": [
+            {
+              "id": 1,
+              "text": "/images/2025-april/saturday-afternoon/1-text.png",
+              "image": "/images/2025-april/saturday-afternoon/1-image.png"
+            },
+            {
+              "id": 2,
+              "text": "/images/2025-april/saturday-afternoon/2-text.png",
+              "image": "/images/2025-april/saturday-afternoon/2-image.png"
+            },
+            {
+              "id": 3,
+              "text": "/images/2025-april/saturday-afternoon/3-text.png",
+              "image": "/images/2025-april/saturday-afternoon/3-image.png"
+            },
+            {
+              "id": 4,
+              "text": "/images/2025-april/saturday-afternoon/4-text.png",
+              "image": "/images/2025-april/saturday-afternoon/4-image.png"
+            },
+            {
+              "id": 5,
+              "text": "/images/2025-april/saturday-afternoon/5-text.png",
+              "image": "/images/2025-april/saturday-afternoon/5-image.png"
+            },
+            {
+              "id": 6,
+              "text": "/images/2025-april/saturday-afternoon/6-text.png",
+              "image": "/images/2025-april/saturday-afternoon/6-image.png"
+            },
+            {
+              "id": 7,
+              "text": "/images/2025-april/saturday-afternoon/7-text.png",
+              "image": "/images/2025-april/saturday-afternoon/7-image.png"
+            }
+          ]
+        },
+        {
+          "id": "saturday-evening",
+          "name": "Saturday Evening",
+          "pairs": [
+            {
+              "id": 1,
+              "text": "/images/2025-april/saturday-evening/1-text.png",
+              "image": "/images/2025-april/saturday-evening/1-image.png"
+            },
+            {
+              "id": 2,
+              "text": "/images/2025-april/saturday-evening/2-text.png",
+              "image": "/images/2025-april/saturday-evening/2-image.png"
+            },
+            {
+              "id": 3,
+              "text": "/images/2025-april/saturday-evening/3-text.png",
+              "image": "/images/2025-april/saturday-evening/3-image.png"
+            },
+            {
+              "id": 4,
+              "text": "/images/2025-april/saturday-evening/4-text.png",
+              "image": "/images/2025-april/saturday-evening/4-image.png"
+            },
+            {
+              "id": 5,
+              "text": "/images/2025-april/saturday-evening/5-text.png",
+              "image": "/images/2025-april/saturday-evening/5-image.png"
+            }
+          ]
+        },
+        {
+          "id": "sunday-morning",
+          "name": "Sunday Morning",
+          "pairs": [
+            {
+              "id": 1,
+              "text": "/images/2025-april/sunday-morning/1-text.png",
+              "image": "/images/2025-april/sunday-morning/1-image.png"
+            },
+            {
+              "id": 2,
+              "text": "/images/2025-april/sunday-morning/2-text.png",
+              "image": "/images/2025-april/sunday-morning/2-image.png"
+            },
+            {
+              "id": 3,
+              "text": "/images/2025-april/sunday-morning/3-text.png",
+              "image": "/images/2025-april/sunday-morning/3-image.png"
+            },
+            {
+              "id": 4,
+              "text": "/images/2025-april/sunday-morning/4-text.png",
+              "image": "/images/2025-april/sunday-morning/4-image.png"
+            },
+            {
+              "id": 5,
+              "text": "/images/2025-april/sunday-morning/5-text.png",
+              "image": "/images/2025-april/sunday-morning/5-image.png"
+            },
+            {
+              "id": 6,
+              "text": "/images/2025-april/sunday-morning/6-text.png",
+              "image": "/images/2025-april/sunday-morning/6-image.png"
+            },
+            {
+              "id": 7,
+              "text": "/images/2025-april/sunday-morning/7-text.png",
+              "image": "/images/2025-april/sunday-morning/7-image.png"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
